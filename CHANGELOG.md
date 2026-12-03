@@ -1,5 +1,12 @@
 ## Unreleased
 
+### Security
+
+- Web demo lockfile: `cross-spawn` 7.0.6 → 7.1.2 for the critical advisory
+  GHSA-ghv9-86vm-4v8m (command injection when spawning batch files on
+  Windows). It reaches the demo only through ESLint, a dev dependency. The
+  package is unchanged.
+
 ### Changed
 
 - CI checks formatting for the whole example app (it covered three example
