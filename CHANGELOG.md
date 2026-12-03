@@ -36,6 +36,10 @@
   `>=24.22.3`) and npm (`engines.npm` 12.2.3). Its CI job reads Node from
   `.nvmrc` and installs npm 12.2.3, instead of floating Node 24 with the npm it
   bundles. The package is unchanged.
+- Web demo dependencies: `@walletconnect/sign-client` and
+  `@walletconnect/types` 2.26.1, Vite 8.4.0 (rolldown 1.3.4), ESLint 10.16.0,
+  typescript-eslint 8.74.0, plus transitive refreshes. The package is
+  unchanged.
 
 ## 0.1.2
 
