@@ -43,6 +43,9 @@
 - Web demo tooling: Node 24.22.3 → 26.13.1 (`.nvmrc`, `engines.node`
   `>=26.13.1`), which its CI job reads from `.nvmrc`. npm stays 12.2.3. The
   package is unchanged.
+- Example dependencies: `cardano_flutter_sdk` ^5.5.0 → ^6.0.3, which brings
+  `cardano_dart_types` 4.0.2 and cbor 6.5.4. No example code changes were
+  needed. The package doesn't depend on the SDK and is unchanged.
 
 ## 0.1.2
 
