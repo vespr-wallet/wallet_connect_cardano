@@ -17,7 +17,7 @@
   Kotlin Gradle plugin 2.4.20 → 2.4.21; web demo Vite 8.3.7 → 8.3.8 (rolldown
   1.2.19), and the demo gets an `.npmrc` with `min-release-age=5`, so npm
   skips releases younger than five days.
-- Tooling: Flutter 3.50.1 (still Dart 3.14.0) in `.tool-versions` and CI.
+- Tooling: Flutter 3.50.2 (Dart 3.14.2) in `.tool-versions` and CI.
 - Tooling: CI reads the Flutter version from `.tool-versions` instead of a
   hard-coded `flutter-version`, so a Flutter bump only edits `.tool-versions`.
   The step fails if the `flutter` line is missing.
