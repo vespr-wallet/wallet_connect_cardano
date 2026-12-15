@@ -9,6 +9,7 @@
 
 ### Changed
 
+- The web demo now builds with TypeScript 7.0.2. The Dart package is unchanged.
 - Web demo lint now runs Oxlint in CI and locally. Non-null assertions still
   fail the check. The Dart package is unchanged.
 - CI checks formatting for the whole example app (it covered three example
