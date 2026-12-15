@@ -9,6 +9,8 @@
 
 ### Changed
 
+- Web demo lint now runs Oxlint in CI and locally. Non-null assertions still
+  fail the check. The Dart package is unchanged.
 - CI checks formatting for the whole example app (it covered three example
   files and `example/test`), and the example is formatted. The README's
   development checks match CI (`dart analyze --fatal-infos`). The package code
