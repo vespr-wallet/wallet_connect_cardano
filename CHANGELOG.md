@@ -9,6 +9,8 @@
 
 ### Changed
 
+- Tooling: Flutter 3.50.3 / Dart 3.14.3 in `.tool-versions`, which CI reads.
+  The minimum SDK constraints are unchanged.
 - The web demo now builds with TypeScript 7.0.2. The Dart package is unchanged.
 - Web demo lint now runs Oxlint in CI and locally. Non-null assertions still
   fail the check. The Dart package is unchanged.
