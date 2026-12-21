@@ -14,6 +14,9 @@
 - Web demo toolchain: Node 26.14.0 → 26.15.0 (`.nvmrc` and `engines`); lockfile
   refresh (`ws` 7.5.15, `lru-cache` 11.6.0, `@types/node` 26.6.12). The Dart
   package is unchanged.
+- Web demo toolchain: Node 26.15.0 → 26.15.1 (`.nvmrc` and `engines`); lockfile
+  refresh (`@walletconnect/sign-client` / `types` 2.26.2, `vite` 8.4.4 with
+  `rolldown` 1.5.0, `oxlint` 1.98.0). The Dart package is unchanged.
 - The web demo now builds with TypeScript 7.0.2. The Dart package is unchanged.
 - Web demo lint now runs Oxlint in CI and locally. Non-null assertions still
   fail the check. The Dart package is unchanged.
