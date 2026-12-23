@@ -6,6 +6,8 @@
   GHSA-ghv9-86vm-4v8m (command injection when spawning batch files on
   Windows). It reaches the demo only through ESLint, a dev dependency. The
   package is unchanged.
+- Web demo: an npm override takes `es-toolkit` 1.54.0 (was 1.45.1), the fixed
+  version of a transitive dependency of WalletConnect. The package is unchanged.
 
 ### Changed
 
