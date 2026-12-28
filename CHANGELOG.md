@@ -21,6 +21,8 @@
   `rolldown` 1.5.0, `oxlint` 1.98.0). The Dart package is unchanged.
 - Web demo lockfile refresh: `typescript` 7.0.2 → 7.1.2 and `rolldown` 1.5.0 →
   1.5.1. The Dart package is unchanged.
+- Web demo: `vite` 8.4.4 → 8.4.5 and `oxlint` 1.98.0 → 1.99.0. The built demo and
+  the Dart package are unchanged.
 - The web demo now builds with TypeScript 7.0.2. The Dart package is unchanged.
 - Web demo lint now runs Oxlint in CI and locally. Non-null assertions still
   fail the check. The Dart package is unchanged.
